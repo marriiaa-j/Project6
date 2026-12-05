@@ -7,5 +7,3 @@
 
 console.log("HELLO WORLD");
 
-// Reference:
-// https://nodejs.org/api/console.html
